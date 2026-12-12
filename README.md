@@ -17,3 +17,7 @@ The `recipes/default` recipe, applied when the module is installed, sets up:
   Friendly Captcha, which the browser solves. No form asks a math question.
 - **Hardening:** Security Kit headers, Flood control, login flood limits,
   Security Review checks and the Klaro consent manager.
+
+## Sponsor
+
+This project is free and open source. If it helps your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps the Webship projects working with every new Drupal release.
