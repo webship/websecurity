@@ -1,0 +1,34 @@
+{
+  "patches": {
+    "drupal/antibot": {
+      "Issue #3595688: Automated Drupal 12 compatibility fixes for antibot 2.0.x-dev (core_version_requirement only)": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/antibot--2026-10-01--3595688--info-yml.patch"
+    },
+    "drupal/friendlycaptcha": {
+      "Issue #3598483: Automated Drupal 12 compatibility fixes for friendlycaptcha 2.x-dev (core_version_requirement only)": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/friendlycaptcha--2026-10-01--3598483--info-yml.patch",
+      "Issue #3598483: Automated Drupal 12 compatibility fixes for friendlycaptcha 2.x-dev (RequirementSeverity)": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/friendlycaptcha--2026-10-01--3598483--mr-33--requirements-1-1-4.patch"
+    },
+    "drupal/honeypot": {
+      "Issue #3598930: Automated Drupal 12 compatibility fixes for honeypot 2.2.x-dev": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/honeypot--2026-10-01--3598930--mr-68.patch",
+      "Issue #3598930: Automated Drupal 12 compatibility fixes for honeypot 2.2.x-dev (core_version_requirement only)": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/honeypot--2026-10-01--3598930--info-yml.patch"
+    },
+    "drupal/klaro": {
+      "Issue #3599465: Automated Drupal 12 compatibility fixes for klaro 3.1.x-dev": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/klaro--2026-10-01--3599465--mr-136.patch",
+      "Issue #3599465: Automated Drupal 12 compatibility fixes for klaro 3.1.x-dev (core_version_requirement only)": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/klaro--2026-10-01--3599465--info-yml.patch"
+    },
+    "drupal/login_emailusername": {
+      "Issue #3599826: Drupal 12 compatibility (core_version_requirement only)": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/login_emailusername--2026-10-04--3599826--info-yml.patch"
+    },
+    "drupal/recaptcha_v3": {
+      "Issue #3622964: recaptcha_v3.settings is installed without a langcode": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/recaptcha_v3--2026-09-15--3622964--mr-47.patch",
+      "Issue #3610342: Automated Drupal 12 compatibility fixes for recaptcha_v3 2.0.x-dev": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/recaptcha_v3--2026-10-01--3610342--mr-45.patch",
+      "Issue #3610342: Automated Drupal 12 compatibility fixes for recaptcha_v3 2.0.x-dev (core_version_requirement only)": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/recaptcha_v3--2026-10-01--3610342--info-yml.patch"
+    },
+    "drupal/seckit": {
+      "Issue #3602835: Automated Drupal 12 compatibility fixes for seckit 2.x-dev": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/seckit--2026-10-01--3602835--mr-62.patch"
+    },
+    "drupal/security_review": {
+      "Issue #3602857: Drupal 12 compatibility (core_version_requirement only)": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/security_review--2026-10-04--3602857--info-yml.patch",
+      "Drupal 12: RequirementSeverity": "https://raw.githubusercontent.com/webship/patches/refs/heads/patches/security_review--2026-10-04--d12--requirement-severity.patch"
+    }
+  }
+}
