@@ -43,5 +43,24 @@
     "drupal/eca": "^2.1.0-beta1 || ^3",
     "drupal/login_emailusername": "^3",
     "drupal/token": "^1"
+  },
+  "require-dev": {
+    "cweagans/composer-patches": "^2",
+    "webship/patches": "~12.0"
+  },
+  "config": {
+    "allow-plugins": {
+      "cweagans/composer-patches": true,
+      "oomphinc/composer-installers-extender": false,
+      "webship/patches": true
+    }
+  },
+  "extra": {
+    "composer-patches": {
+      "allowed-dependency-patches": [
+        "webship/patches",
+        "webship/drupal-patches"
+      ]
+    }
   }
 }
